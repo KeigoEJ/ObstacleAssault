@@ -1,0 +1,58 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.vs/
+*.opensdf
+*.sdf
+*.suo
+*.tmp
+*.log
+*.obj
+*.pdb
+*.ipdb
+*.iobj
+*.DS_Store
+
+# Build
+Build/*
+!Build/*.target
+
+# Plugins Intermediate
+Plugins/*/Intermediate/
+Plugins/*/Binaries/
+
+# Ignore config backups
+Config/*/*.ini.tmp
+
+# Ignore local project files
+*.local
+*.user
+*.users
+*.swp
+*.swn
+*.swo
+
+# Block Visual Studio cache + database files
+.vs/
+.vs/**
+
+# Block Visual Studio database files directly
+*.VC.db
+*.VC.opendb
+*.ipch
+
+# Block Unreal Build artifacts (these folders create giant PCH files)
+Intermediate/
+Intermediate/**
+
+# Block Unreal Editor SharedPCH files
+*.pch
+*.gch
+
+# Block Build folder entirely (Unreal regenerates it)
+Build/
+Build/**
+
